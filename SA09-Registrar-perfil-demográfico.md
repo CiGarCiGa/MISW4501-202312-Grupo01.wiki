@@ -7,6 +7,13 @@ PARA que SportApp lleve el control de mi evolución.
 ## Criterios de aceptación
 
 ## Prototipo
+Link(https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-633&scaling=scale-down&page-id=0%3A1)
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/5d0ee341-9dc4-497f-9d01-f5f687d9f291)
+Link(https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-686&scaling=scale-down&page-id=0%3A1)
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/2f5e433e-c2f5-468d-8d5b-a7a549c6293c)
+Link(https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-337&scaling=scale-down&page-id=0%3A1)
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/9bb7d77c-e0e9-4e6a-883a-1b5e83e3759e)
+
 
 ## Revisión
 
