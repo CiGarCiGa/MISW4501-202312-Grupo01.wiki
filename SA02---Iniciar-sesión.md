@@ -7,6 +7,10 @@ PARA poder hacer uso de los servicios de SportApp.
 ## Criterios de aceptación
 
 ## Prototipo
+[Link Figma](https://www.figma.com/proto/Hykt76LJHz4H92dq9iYIYS/SportApp---AppM%C3%B3vil?type=design&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A3&show-proto-sidebar=1&node-id=2-3)<br>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/d59761c5-2135-4dc4-9902-c503842b97e2)<br>
+[Link Figma](https://www.figma.com/proto/Hykt76LJHz4H92dq9iYIYS/SportApp---AppM%C3%B3vil?type=design&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A3&show-proto-sidebar=1&node-id=2-22)<br>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/2420c1d3-c915-44fe-8c6e-bf29225dce86)<br>
 
 ## Revisión
 
