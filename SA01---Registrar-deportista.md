@@ -9,7 +9,7 @@ PARA quedar activo en el sistema.
 * La direccion de correo electronico de usuario debe ser único en el sistema, de modo que no se permita el registro de dos deportistas con el mismo nombre de usuario.
 * La contraseña debe cumplir con los requisitos de seguridad establecidos por el sistema, como una longitud mínima, la inclusión de caracteres especiales y la combinación de letras mayúsculas y minúsculas.
 * El sistema debe verificar que se ingresen todos los campos obligatorios y que el formato de la dirección de correo electrónico sea válido.
-* Una vez que se haya registrado con éxito, el sistema debe almacenar la información del deportista en una base de datos y asignarle un estado de "activo".
+* El usuario debe registrarse una única vez. 
 * El deportista debe recibir una notificación de registro exitoso en su dirección de correo electrónico proporcionada durante el proceso de registro.
 * El sistema debe proporcionar un mensaje de error claro si ocurre algún problema durante el registro, como un nombre de usuario duplicado o una contraseña no válida.
 * El portal web debe permitir a los deportistas iniciar sesión usando su nombre de usuario y contraseña registrados previamente.
