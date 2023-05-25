@@ -12,13 +12,13 @@ PARA poder hacer uso de los servicios de SportApp.
 * Posterior al inicio de sesión debe redirigir al homepage de la aplicación móvil.
 * En caso de error en la autenticación debe mostrarse un diálogo que indique que el error "Usuario o contraseña inválido".
 
-#Actividades
-* Código base de la aplicación móvil en Kotlin
-* Configuración e integración de la aplicación con AWS Cógnito
-* Configuración del API Gateway AWS
-* Creación de la página y formulario en el frontend
-* Creación de pruebas e2e
-* Creación de pruebas en el backend (si es necesario)
+## Actividades
+* [ ] Código base de la aplicación móvil en Kotlin
+* [ ] Configuración e integración de la aplicación con AWS Cógnito
+* [ ] Configuración del API Gateway AWS
+* [ ] Creación de la página y formulario en el frontend
+* [ ] Creación de pruebas
+* [ ] Creación de pruebas en el backend (si es necesario)
 
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/Hykt76LJHz4H92dq9iYIYS/SportApp---AppM%C3%B3vil?type=design&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A3&show-proto-sidebar=1&node-id=2-3)<br>
