@@ -5,6 +5,12 @@ QUIERO desde el portal web registrar mis datos demográficos (país y ciudad de 
 PARA que SportApp lleve el control de mi evolución.
 
 ## Criterios de aceptación
+* El portal web debe tener un formulario de registro que permita al deportista ingresar sus datos demográficos.
+* El formulario debe incluir campos obligatorios para el país y ciudad de origen, país, ciudad y dirección de residencia, edad, peso, estatura e índice de masa corporal.
+* Una vez que el deportista complete el formulario y lo envíe, los datos demográficos deben ser almacenados en la base de datos de SportApp.
+* El deportista debe recibir una notificación de que sus datos demográficos han sido registrados correctamente.
+* SportApp debe proporcionar una interfaz de usuario donde el deportista pueda ver y acceder a sus datos demográficos registrados.
+* Los datos demográficos del deportista deben ser utilizados por SportApp para llevar un control de su evolución, por ejemplo, para calcular cambios en el índice de masa corporal a lo largo del tiempo.
 
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-633&scaling=scale-down&page-id=0%3A1)<br/>
