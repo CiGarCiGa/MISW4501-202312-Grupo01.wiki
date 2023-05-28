@@ -12,6 +12,16 @@ PARA que SportApp lleve el control de mi evolución.
 * SportApp debe proporcionar una interfaz de usuario donde el deportista pueda ver y acceder a sus datos demográficos registrados.
 * Los datos demográficos del deportista deben ser utilizados por SportApp para llevar un control de su evolución, por ejemplo, para calcular cambios en el índice de masa corporal a lo largo del tiempo.
 
+## Actividades
+* [ ] Levantar infraestructura necesaria (EC2, Aplicación front-end y de la aplicación backend)
+* [ ] Integración con herramienta DevOps CI/CD
+* [ ] Código base de la aplicación portal web
+* [ ] Configuración del API Gateway AWS
+* [ ] Creación de la página y formulario en el frontend
+* [ ] Creación de pruebas en el frontend
+* [ ] Creación backend
+* [ ] Creación de pruebas en el backend
+
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-633&scaling=scale-down&page-id=0%3A1)<br/>
 ![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/5d0ee341-9dc4-497f-9d01-f5f687d9f291)<br/>
