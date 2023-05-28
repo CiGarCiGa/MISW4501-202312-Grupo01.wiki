@@ -5,7 +5,8 @@ QUIERO hacer login en la aplicación móvil
 PARA poder hacer uso de los servicios de SportApp.
 
 ## Criterios de aceptación
-* Al abrir la aplicación por primera vez, es obligatorio que aparezca la pantalla de Inicio de sesión
+* Al abrir la aplicación por primera vez, es obligatorio que aparezca la pantalla de Inicio de sesión.
+* El usuario debe estar previamente registrado en la aplicación.
 * El input de entrada de la contraseña debe ser secreto, mientras que el del usuario debe visualizarse con normalidad
 * Debe visualizarse el logo de SportApp en la pantalla de inicio
 * El inicio de sesión debe integrarse con el servicio de cógnito de AWS
