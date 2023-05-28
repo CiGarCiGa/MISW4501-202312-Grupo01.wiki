@@ -12,6 +12,7 @@ PARA poder hacer uso de los servicios de SportApp.
 * El inicio de sesión debe integrarse con el servicio de cógnito de AWS
 * Posterior al inicio de sesión debe redirigir al homepage de la aplicación móvil.
 * En caso de error en la autenticación debe mostrarse un diálogo que indique un error: "Usuario o contraseña inválido".
+* Esta funcionalidad debe incluir versión inglés y en español
 
 ## Actividades
 * [ ] Levantar infraestructura necesaria (AWS Cógnito)
