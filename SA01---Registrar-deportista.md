@@ -14,6 +14,7 @@ PARA quedar activo en el sistema.
 * El sistema debe proporcionar un mensaje de error claro si ocurre algún problema durante el registro, como un nombre de usuario duplicado o una contraseña no válida.
 * El portal web debe permitir a los deportistas iniciar sesión usando su nombre de usuario y contraseña registrados previamente.
 * El sistema debe mantener la información de registro del deportista de manera confidencial y no compartirla con terceros sin el consentimiento del deportista.
+* Esta funcionalidad debe incluir versión inglés y en español
 
 ## Actividades
 * [ ] Levantar infraestructura necesaria (EC2, Aplicación front-end)
