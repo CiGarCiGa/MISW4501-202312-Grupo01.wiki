@@ -15,6 +15,16 @@ PARA quedar activo en el sistema.
 * El portal web debe permitir a los deportistas iniciar sesión usando su nombre de usuario y contraseña registrados previamente.
 * El sistema debe mantener la información de registro del deportista de manera confidencial y no compartirla con terceros sin el consentimiento del deportista.
 
+## Actividades
+* [ ] Levantar infraestructura necesaria (EC2, Aplicación front-end)
+* [ ] Integración con herramienta DevOps CI/CD
+* [ ] Código base de la aplicación portal web
+* [ ] Configuración del API Gateway AWS
+* [ ] Creación de la página y formulario en el frontend
+* [ ] Creación de pruebas en el frontend
+* [ ] Creación backend
+* [ ] Creación de pruebas en el backend
+
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=11-341&scaling=scale-down&page-id=0%3A1)<br/>
 ![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/a406e4c9-92b6-4ad5-8133-afb19b7ad685)<br/>
