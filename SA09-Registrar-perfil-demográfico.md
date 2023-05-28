@@ -11,6 +11,7 @@ PARA que SportApp lleve el control de mi evolución.
 * El deportista debe recibir una notificación de que sus datos demográficos han sido registrados correctamente.
 * SportApp debe proporcionar una interfaz de usuario donde el deportista pueda ver y acceder a sus datos demográficos registrados.
 * Los datos demográficos del deportista deben ser utilizados por SportApp para llevar un control de su evolución, por ejemplo, para calcular cambios en el índice de masa corporal a lo largo del tiempo.
+* Esta funcionalidad debe incluir versión inglés y en español
 
 ## Actividades
 * [ ] Levantar infraestructura necesaria (EC2, Aplicación front-end y de la aplicación backend)
