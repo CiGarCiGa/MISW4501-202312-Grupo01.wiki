@@ -10,9 +10,10 @@ PARA poder hacer uso de los servicios de SportApp.
 * Debe visualizarse el logo de SportApp en la pantalla de inicio
 * El inicio de sesión debe integrarse con el servicio de cógnito de AWS
 * Posterior al inicio de sesión debe redirigir al homepage de la aplicación móvil.
-* En caso de error en la autenticación debe mostrarse un diálogo que indique que el error "Usuario o contraseña inválido".
+* En caso de error en la autenticación debe mostrarse un diálogo que indique un error: "Usuario o contraseña inválido".
 
 ## Actividades
+* [ ] Levantar infraestrcutura necesaria (AWS Cógnito, integración con herramienta DevOps CI/CD)
 * [ ] Código base de la aplicación móvil en Kotlin
 * [ ] Configuración e integración de la aplicación con AWS Cógnito
 * [ ] Configuración del API Gateway AWS
