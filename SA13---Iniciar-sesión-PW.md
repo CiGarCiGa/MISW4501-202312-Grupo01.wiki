@@ -15,12 +15,11 @@ PARA poder hacer uso de los servicios de SportApp.
 * Esta funcionalidad debe incluir versión inglés y en español
 
 ### Actividades
-* [ ] Código base de la aplicación del portal Web en Angular
-* [ ] Configuración e integración de la aplicación con AWS Cógnito
+* [*] Código base de la aplicación del portal Web en Angular
+* [*] Configuración e integración de la aplicación con AWS Cógnito
 * [ ] Configuración del API Gateway AWS
-* [ ] Creación de la página y formulario en el frontend
+* [*] Creación de la página y formulario en el frontend
 * [ ] Creación de pruebas e2e
-* [ ] Creación de pruebas en el backend (si es necesario)
 
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=11-87&scaling=scale-down&page-id=0%3A1)<br/>
