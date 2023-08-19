@@ -22,9 +22,9 @@ PARA poder acceder a los servicios correspondientes del plan seleccionado.
 
 Criterio | Revisión
 -- | --
-Independiente | La HU es independiente se centra en el listado de museos; por tanto no se necesita tener implementada otra HU.
-Negociable | En la HU se puede negociar cómo se presentará la información
-Valiosa | La HU es la más importante de la aplicación dado que el objetivo es enseñar a los usuarios los museos de arte moderno.
-Estimable | La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana.
+Independiente | La HU es independiente se centra en la selección de un plan deportivo; Para ellos el usuario debe estar registrado en el sistema.
+Negociable | En la HU se puede negociar cómo se presentará la información, específicamente en la selección del plan.
+Valiosa | La HU es la más importante porque permite disponer de las herramientas de entrenamiento dependiendo del plan seleccionado.
+Estimable | La HU es pequeña en términos de puntos de historia y esta perfectamente planeada para desarrollarse en un sprint.
 Pequeña | La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs que pueden tomar menos tiempo en desarrollarse.
-Testeable | La HU se puede probar fácilmente a partir de datos de museos y comprobar su respectivo despliegue.
+Testeable | La HU se puede probar fácilmente a partir de los 3 planes disponibles.
