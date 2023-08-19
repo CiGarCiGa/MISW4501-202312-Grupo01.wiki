@@ -6,6 +6,10 @@ PARA poder acceder a los servicios correspondientes del plan seleccionado.
 
 ## Criterios de aceptación
 
+* El usuario debe estar autenticado en el sistema
+* Debe existir en el menú la opción de seleccionar el perfil deportivo
+*  
+
 ## Actividades
 * [ ] Agregar paso 4 en el registro del deportista (En el frontend)
 * [ ] Crear nuevo servicio de de planes y servicios (Backend) y hacer registro
