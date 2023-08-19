@@ -7,6 +7,11 @@ PARA tener la información que debo seguir en mi rutina de ejercicio
 ## Criterios de aceptación
 
 ## Prototipo
+[Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-1076&scaling=scale-down&page-id=0%3A1)
+<img width="758" alt="image" src="https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/fb49893a-5446-4a07-b824-21b75a379bce">
+
+[Link Figna](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-1132&scaling=scale-down&page-id=0%3A1)
+<img width="720" alt="image" src="https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/a9c8160e-d4af-4cb4-99bd-79a9a6e3a4e7">
 
 ## Revisión
 
