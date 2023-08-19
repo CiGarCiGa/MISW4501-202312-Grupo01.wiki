@@ -5,6 +5,10 @@ QUIERO programar una sesión virtual con el entrenador
 PARA recibir retroalimentación sobre el proceso de entrenamiento
 
 ## Criterios de aceptación
+* El usuario debe estar autenticado en el sistema.
+* Debe existir una opción en el menu con la opción de programar sesión.
+* Debe existir un formulado donde esté las opciones del mock y debe permitir guardar la información.
+* EL sistema debe mostrar al usuario la confirmación del guardado de la sesión.
 
 ## Actividades
 * [ ] Crear menu de navegación hacia Programar sesión virtual
@@ -30,9 +34,9 @@ PARA recibir retroalimentación sobre el proceso de entrenamiento
 
 Criterio | Revisión
 -- | --
-Independiente | La HU es independiente se centra en el listado de museos; por tanto no se necesita tener implementada otra HU.
-Negociable | En la HU se puede negociar cómo se presentará la información
-Valiosa | La HU es la más importante de la aplicación dado que el objetivo es enseñar a los usuarios los museos de arte moderno.
-Estimable | La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana.
-Pequeña | La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs que pueden tomar menos tiempo en desarrollarse.
-Testeable | La HU se puede probar fácilmente a partir de datos de museos y comprobar su respectivo despliegue.
+Independiente | La HU es independiente, se centra en permitirle al usuario completar un formulario para programar una sesión virtual.
+Negociable | En la HU se puede negociar cómo se presentará la información, los tipos de campos.
+Valiosa | La HU no es la mas relevante, pero es necesario para la interacción entre el usuario final y el profesional. 
+Estimable | Por la interacción y los campos del formulario la HU es fácil de estimar.
+Pequeña | La HU esta estimada como pequeña, el flujo y le formulario de registro de la sesión es relativamente fácil de implementar.
+Testeable | La HU se puede probar fácilmente a partir de datos ingresados en el formulario.
