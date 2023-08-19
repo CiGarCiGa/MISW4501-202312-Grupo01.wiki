@@ -7,6 +7,11 @@ PARA consultar la información y ver mi progreso en la aplicación SportApp
 ## Criterios de aceptación
 
 ## Prototipo
+[Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-573&scaling=scale-down&page-id=0%3A1)<br/>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/a5365298-81c5-4754-8a38-b467785c5a31)
+
+[Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-788&scaling=scale-down&page-id=0%3A1)<br/>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/9112e6f2-dfec-4b7a-a446-7b57726c3fc8)
 
 ## Revisión
 
