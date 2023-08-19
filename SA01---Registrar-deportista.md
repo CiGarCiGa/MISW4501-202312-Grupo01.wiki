@@ -17,11 +17,11 @@ PARA quedar activo en el sistema.
 * Esta funcionalidad debe incluir versión inglés y en español
 
 ## Actividades
-* [ ] Levantar infraestructura necesaria (EC2, Aplicación front-end)
-* [ ] Integración con herramienta DevOps CI/CD
-* [ ] Código base de la aplicación portal web
-* [ ] Configuración del API Gateway AWS
-* [ ] Creación de la página y formulario en el frontend
+* [x] Levantar infraestructura necesaria (EC2, Aplicación front-end)
+* [x] Integración con herramienta DevOps CI/CD
+* [x] Código base de la aplicación portal web
+* [x] Configuración del API Gateway AWS
+* [x] Creación de la página y formulario en el frontend
 * [ ] Creación de pruebas en el frontend
 * [ ] Creación backend
 * [ ] Creación de pruebas en el backend
