@@ -6,6 +6,13 @@ PARA tener la información que debo seguir en mi rutina de ejercicio
 
 ## Criterios de aceptación
 
+## Actividades
+* [ ] Crear opción en la navegación para visualizar el plan de entranmiento
+* [ ] Crear nueva Activity relacionada a la visualización de entranmiento
+* [ ] Configuración e integración de la aplicación con AWS Cógnito
+* [ ] Creación e integración del servicio de visualización de entrenamiento en Plans & Services
+* [ ] Creación de pruebas
+
 ## Prototipo
 
 ## Revisión
