@@ -7,7 +7,7 @@ PARA poder acceder a los servicios correspondientes del plan seleccionado.
 ## Criterios de aceptación
 
 ## Actividades
-* [ ] Agregar paso 4 en el registro del deportista (En el frontedn)
+* [ ] Agregar paso 4 en el registro del deportista (En el frontend)
 * [ ] Crear nuevo servicio de de planes y servicios (Backend) y hacer registro
 * [ ] Integrar con el nuevo servicio
 * [ ] Configuración del API Gateway AWS
