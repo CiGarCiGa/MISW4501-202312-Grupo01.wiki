@@ -5,6 +5,7 @@ QUIERO programar una sesión virtual con el entrenador
 PARA recibir retroalimentación sobre el proceso de entrenamiento
 
 ## Criterios de aceptación
+
 * El usuario debe estar autenticado en el sistema.
 * Debe existir una opción en el menu con la opción de programar sesión.
 * Debe existir un formulado donde esté las opciones del mock y debe permitir guardar la información.
