@@ -6,6 +6,13 @@ PARA consultar la información y ver mi progreso en la aplicación SportApp
 
 ## Criterios de aceptación
 
+## Actividades
+* [ ] Creación nuevo componente para visualizar información del deportista
+* [ ] Configuración e integración del API Gateway AWS
+* [ ] Configuración e integración con Strava
+* [ ] Creación de pruebas en el frontend
+* [ ] Creación de pruebas en el backend
+
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-573&scaling=scale-down&page-id=0%3A1)<br/>
 ![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/a5365298-81c5-4754-8a38-b467785c5a31)
