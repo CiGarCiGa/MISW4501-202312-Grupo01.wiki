@@ -6,7 +6,19 @@ PARA asistir a dichos los espacios y eventos cercanos.
 
 ## Criterios de aceptación
 
+## Actividades
+* [ ] Crear nuevo componente para la visuzalición de eventos
+* [ ] Crear nuevo servicio de eventos
+* [ ] Integrar con el nuevo servicio
+* [ ] Configuración del API Gateway AWS
+* [ ] Creación de pruebas en el frontend
+* [ ] Creación de pruebas en el backend
+
 ## Prototipo
+[Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-942&scaling=scale-down&page-id=0%3A1)<br/>
+<img width="782" alt="image" src="https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/8d8e1a2d-ea0a-4150-b90d-feb047160370">
+[Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-1000&scaling=scale-down&page-id=0%3A1)<br/>
+<img width="733" alt="image" src="https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/9802e043-3560-4fbe-b2f0-a9a75d984e9f">
 
 ## Revisión
 
