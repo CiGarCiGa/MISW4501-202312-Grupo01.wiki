@@ -6,7 +6,17 @@ PARA poder acceder a los servicios correspondientes del plan seleccionado.
 
 ## Criterios de aceptación
 
+## Actividades
+* [ ] Agregar paso 4 en el registro del deportista (En el frontedn)
+* [ ] Crear nuevo servicio de de planes y servicios (Backend) y hacer registro
+* [ ] Integrar con el nuevo servicio
+* [ ] Configuración del API Gateway AWS
+* [ ] Creación de pruebas en el frontend
+* [ ] Creación de pruebas en el backend
+
 ## Prototipo
+[Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-500&scaling=scale-down&page-id=0%3A1)
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/e1d5cda1-6ca6-4e19-9012-1e9124111939)
 
 ## Revisión
 
