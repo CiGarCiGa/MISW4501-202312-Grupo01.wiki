@@ -6,9 +6,15 @@ PARA tener la información que debo seguir en mi rutina de ejercicio
 
 ## Criterios de aceptación
 
+* El usuario debe estar autenticado en el sistema de la aplicación móvil.
+* Debe existir en el menu la opción de ver entrenamiento.
+* Debe presentarse un control donde el usuario pueda buscar sus entrenamientos por fecha.
+* Se debe listar los entrenamientos disponibles en la fecha seleccionada.
+* El usuario podrá seleccionar e iniciar el entrenamiento mediante un botón.  
+
 ## Actividades
-* [ ] Crear opción en la navegación para visualizar el plan de entranmiento
-* [ ] Crear nueva Activity relacionada a la visualización de entranmiento
+* [ ] Crear opción en la navegación para visualizar el plan de entrenamiento
+* [ ] Crear nueva Activity relacionada a la visualización de entrenamiento
 * [ ] Configuración e integración de la aplicación con AWS Cógnito
 * [ ] Creación e integración del servicio de visualización de entrenamiento en Plans & Services
 * [ ] Creación de pruebas
@@ -28,9 +34,9 @@ PARA tener la información que debo seguir en mi rutina de ejercicio
 
 Criterio | Revisión
 -- | --
-Independiente | La HU es independiente se centra en el listado de museos; por tanto no se necesita tener implementada otra HU.
-Negociable | En la HU se puede negociar cómo se presentará la información
-Valiosa | La HU es la más importante de la aplicación dado que el objetivo es enseñar a los usuarios los museos de arte moderno.
-Estimable | La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana.
-Pequeña | La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs que pueden tomar menos tiempo en desarrollarse.
-Testeable | La HU se puede probar fácilmente a partir de datos de museos y comprobar su respectivo despliegue.
+Independiente | La HU es independiente se centra en el listado de entrenamientos basado en una fecha.
+Negociable | En la HU se puede negociar cómo se presentará la información.
+Valiosa | La HU es importante dado que el objetivo es realizar entrenamientos basado en una fecha seleccionada.
+Estimable | La HU puede ser desarrollada en el marco del sprint.
+Pequeña | La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs.
+Testeable | La HU se puede probar fácilmente a partir de datos de entrenamientos.
