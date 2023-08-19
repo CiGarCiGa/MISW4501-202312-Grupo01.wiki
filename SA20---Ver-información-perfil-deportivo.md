@@ -6,6 +6,11 @@ PARA consultar la información y ver mi progreso en la aplicación SportApp
 
 ## Criterios de aceptación
 
+* El usuario debe estar autenticado en el sistema.
+* Debe existir en el menu la opción de ver perfil.
+* Se debe presentar la información del deportista con los datos básicos y demográfico.
+
+
 ## Actividades
 * [ ] Creación nuevo componente para visualizar información del deportista
 * [ ] Configuración e integración del API Gateway AWS
