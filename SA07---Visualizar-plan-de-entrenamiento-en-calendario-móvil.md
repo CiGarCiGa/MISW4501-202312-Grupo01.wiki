@@ -14,6 +14,15 @@ PARA tener la información que debo seguir en mi rutina de ejercicio
 * [ ] Creación de pruebas
 
 ## Prototipo
+[Link Figma](https://www.figma.com/proto/Hykt76LJHz4H92dq9iYIYS/SportApp---AppM%C3%B3vil?type=design&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A3&show-proto-sidebar=1&node-id=2-22)<br/>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/7c826ab4-9542-429d-992d-08d85303b421)
+
+[Link Figma](https://www.figma.com/proto/Hykt76LJHz4H92dq9iYIYS/SportApp---AppM%C3%B3vil?type=design&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A3&show-proto-sidebar=1&node-id=2-52)<br/>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/2f0947f0-1357-4587-bd39-a36c5e7b7eb1)
+
+[Link Figma](https://www.figma.com/proto/Hykt76LJHz4H92dq9iYIYS/SportApp---AppM%C3%B3vil?type=design&scaling=scale-down&page-id=0%3A1&starting-point-node-id=2%3A3&show-proto-sidebar=1&node-id=13-67)<br/>
+![image](https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/d78674c9-9bdd-429a-b439-783703f6ba86)
+
 
 ## Revisión
 
