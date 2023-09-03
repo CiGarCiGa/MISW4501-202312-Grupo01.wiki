@@ -5,6 +5,10 @@ QUIERO crear el entrenamiento en web para los deportistas
 PARA que sigan la rutina de ejercicios sugerida.
 
 ## Criterios de aceptación
+* [ ] El usuario debe estar autenticado en el sistema de la aplicación web como entrenador.
+* [ ] Debe existir en el menu la opción de ver entrenamiento.
+* [ ] Debe crear un grupo de actividades, asociarlos a un plan, a una fecha y a un deportista.
+* [ ] Debe quedar disponible el entrenamiento para el deportista en la fecha establecida por el entrenador.
 
 ## Actividades
 * [ ] Crear nuevo componente para crear entrenamiento como socio
