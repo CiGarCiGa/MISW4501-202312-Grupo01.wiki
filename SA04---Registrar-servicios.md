@@ -5,6 +5,11 @@ QUIERO desde el portal web registrar los servicios que ofrezco
 PARA que los deportistas puedan visualizar y utilizar mis servicios.
 
 ## Criterios de aceptación
+* [ ] El usuario debe estar autenticado en el sistema de la aplicación web como entrenador.
+* [ ] Debe existir en el menu la opción de "crear servicio" solo para los entrenadores.
+* [ ] Debe existir un formulario con la información necesaria para registrar un servicio
+* [ ] Se debe validar que el Servicio sea nuevo y no exista en la base de datos. (Se debe incluir una descripción)
+* [ ] Una vez creado el servicio exitosamente, se muestra un mensaje de confirmación y refirige a la página de inicio.
 
 ## Actividades
 * [ ] Crear nuevo componente para el registro de servicios como socio
