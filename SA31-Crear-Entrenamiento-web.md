@@ -43,9 +43,9 @@ PARA que sigan la rutina de ejercicios sugerida.
 
 Criterio | Revisión
 -- | --
-Independiente | La HU es independiente se centra en el listado de museos; por tanto no se necesita tener implementada otra HU.
+Independiente | La HU es independiente se centra en el crear planes de entrenamientos que contengan actividades y una fecha.
 Negociable | En la HU se puede negociar cómo se presentará la información
-Valiosa | La HU es la más importante de la aplicación dado que el objetivo es enseñar a los usuarios los museos de arte moderno.
-Estimable | La HU puede que sea la que tome más tiempo ya que es la más importante, sin embargo, puede ser desarrollada en el marco de una semana.
-Pequeña | La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs que pueden tomar menos tiempo en desarrollarse.
-Testeable | La HU se puede probar fácilmente a partir de datos de museos y comprobar su respectivo despliegue.
+Valiosa | La HU es la más importante de la aplicación dado que unos de los objetivos del deportista es tener entrenamientos disponibles en una fecha dada.
+Estimable | La HU puede ser desarrollada en el marco del sprint.
+Pequeña | La HU está acotada para que sea desarrollada a su totalidad sin afectar a las demás HUs. 
+Testeable | La HU se puede probar fácilmente a partir de consultas de entrenamientos dado una fecha en un perfil de usuario dado.
