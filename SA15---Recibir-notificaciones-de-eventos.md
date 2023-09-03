@@ -6,6 +6,13 @@ PARA estar atentos y asistir a esos eventos
 
 ## Criterios de aceptación
 
+* El usuario debe estar autenticado en el sistema.
+* Debe existir una opción en la parte superior para ver las notificaciones.
+* El sistema muestra las notificaciones asociadas al usuario. 
+* El usuario puede eliminar las noticaciones si es necesario.
+* Las notificaciones nuevas (aquellas no han sido leidas) deben mostrarse con un ícono de alerta.
+* Esta opción debe estar disponible tanto en inglés como en español el aplicación móvil dependiente de la configuración del idioma.
+
 ## Actividades
 * [ ] Crear nuevo activity de notificaciones
 * [ ] Crear servicio de notificaciones
