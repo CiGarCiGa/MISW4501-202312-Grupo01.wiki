@@ -5,7 +5,7 @@ QUIERO ver en el calendario web mi plan de entrenamiento basado en mis caracter�
 PARA tener la informaci처n que debo seguir en mi rutina de ejercicio
 
 ## Criterios de aceptaci처n
-* [ ] El usuario debe estar autenticado en el sistema de la aplicaci처n m처vil.
+* [ ] El usuario debe estar autenticado en el el portal web.
 * [ ] Debe existir en el menu la opci처n de ver entrenamiento.
 * [ ] Debe presentarse un control donde el usuario pueda buscar sus entrenamientos por fecha.
 * [ ] Se debe listar los entrenamientos disponibles en la fecha seleccionada.
