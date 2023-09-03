@@ -6,6 +6,13 @@ PARA registrar la trazabilidad de mi entrenamiento
 
 ## Criterios de aceptación
 
+* El usuario debe estar autenticado en el sistema.
+* Debe existir una opción en el menu con la opción "Ver entrenamiento". Existe un boton para "Iniciar entrenamiento" del dia.
+* El sistema almacena la información del deportista relacionada al entrenamiento haciendo seguimiento a la actividad del deportista.
+* Se debe mostrar al usuario en la aplicación el paso a paso de las actividades (con su porcentaje) y un botón para continuar con la siguiente actividad como se muestra en el prototipo.
+* Al finalizar la sesión del día, se muestra que ha terminado su sesión, adicionalmente, no será posible volver a hacer la sesión del día, sino que estará habilitado para el siguiente dia.
+* Esta opción debe estar disponible tanto en inglés como en español el aplicación móvil dependiente de la configuración del idioma.
+
 ## Actividades
 * [ ] Crear nueva activity para gestionar sesión deportiva
 * [ ] Crear recurso en servicio de de planes y servicios (Backend) y seguirmiento de la sesión deportiva
