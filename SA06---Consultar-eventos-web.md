@@ -5,6 +5,10 @@ QUIERO consultar en Web el calendario de eventos en los que puedo participar seg
 PARA asistir a dichos los espacios y eventos cercanos.
 
 ## Criterios de aceptación
+* [ ] El usuario debe estar autenticado en el el portal web.
+* [ ] Debe existir en el menu la opción "Consultar eventos" sólo para los deportias logeados.
+* [ ] Debe presentarse un control donde el usuario pueda buscar los eventos por fecha inicial y final.
+* [ ] Se debe listar los eventos disponibles y adicionalmente, una columna para visualizar más detalles del evento. Este abrirá un dialogo con una descripción mas detallada del evento.
 
 ## Actividades
 * [ ] Crear nuevo componente para la visuzalición de eventos
