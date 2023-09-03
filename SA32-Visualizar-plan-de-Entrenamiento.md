@@ -6,6 +6,14 @@ PARA tener la información que debo seguir en mi rutina de ejercicio
 
 ## Criterios de aceptación
 
+## Actividades
+* [ ] Crear nuevo componente para la visuzalición del entrenamiento
+* [ ] Ajustar servicio de training-api
+* [ ] Integrar con el nuevo servicio
+* [ ] Configuración del API Gateway AWS
+* [ ] Creación de pruebas en el frontend
+* [ ] Creación de pruebas en el backend
+
 ## Prototipo
 [Link Figma](https://www.figma.com/proto/BjUh1C1PJ05I0GQo9Ijpbu/PortalWeb---SportApp?type=design&node-id=18-1076&scaling=scale-down&page-id=0%3A1)
 <img width="758" alt="image" src="https://github.com/CiGarCiGa/MISW4501-202312-Grupo01/assets/26679843/fb49893a-5446-4a07-b824-21b75a379bce">
