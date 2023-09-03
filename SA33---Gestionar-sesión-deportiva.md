@@ -14,7 +14,7 @@ PARA registrar la trazabilidad de mi entrenamiento
 * Esta opción debe estar disponible tanto en inglés como en español el aplicación móvil dependiente de la configuración del idioma.
 
 ## Actividades
-* [ ] Crear nueva activity para gestionar sesión deportiva
+* [ ] Crear nuevo(s) fragmento(s) para gestionar sesión deportiva
 * [ ] Crear recurso en servicio de de planes y servicios (Backend) y seguirmiento de la sesión deportiva
 * [ ] Integrar con el nuevo servicio
 * [ ] Configuración del API Gateway AWS
